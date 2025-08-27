@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+    text-decoration: none;
+    outline: none;
+}
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}body {
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+    color: #f5f5f5;
+
+}
+header {
+    margin-top: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 2rem 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.8);
+    filter: drop-shadow();
+    z-index: 1000;
+}
+.logo {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #f5f5f5;
+    text-transform: uppercase;
+    letter-spacing: 0.1rem;
+    user-select: none;
+}
+.logo :hover {
+    transform: scale();
+    color: #ff3d00;
+}
+nav a {
+    font-size: 1.7rem;
+    color: #f5f5f5;
+    margin-left: 3rem;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    transition: all 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+nav a:hover {
+    background: #ff3d00;
+    color: #fff;
+    border-bottom: 3px solid #fff;
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 2rem 4%;
+    }
+    .logo {
+        font-size: 3rem;
+    }
+    nav a {
+        font-size: 1.5rem;
+        margin-left: 1.5rem;
+        padding: 0.4rem 0.8rem;
+    }
+
+    nav a:hover
+    nav a.active 
+     {
+        border-radius: 0.5;
+        background: #ff3d00;
+        color: #fff;
+        border-bottom: 3px solid #fff;
+    }
+}
+
